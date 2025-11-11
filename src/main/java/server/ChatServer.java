@@ -55,12 +55,5 @@ public class ChatServer {
         }
     }
 
-    public static void main(String[] args) {
-        try {
-            ChatServer server = new ChatServer("src/main/resources/server_settings.txt");
-            server.start();
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-    }
+
 }

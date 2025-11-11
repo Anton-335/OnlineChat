@@ -72,12 +72,4 @@ public class ChatClient {
         }
     }
 
-    public static void main(String[] args) {
-        try {
-            ChatClient client = new ChatClient("src/main/resources/client_settings.txt");
-            client.connect();
-        } catch (IOException e) {
-            System.err.println("Ошибка подключения: " + e.getMessage());
-        }
-    }
 }
